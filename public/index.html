@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>我的第一个网站 · 发布练习</title>
+  <style>
+    body { margin:0; min-height:100svh; display:grid; place-items:center; background:#eaf0ff; color:#132654; font:17px/1.65 system-ui }
+    main { width:min(78vw,440px); padding:36px 6vw; background:white; border-radius:24px; box-shadow:0 16px 60px #27488f18 }
+    small { color:#325dcc; letter-spacing:2px }
+    h1 { font-size:clamp(26px,6vw,36px); margin:24px 0 8px }
+    code { display:block; background:#eff4ff; padding:14px; border-radius:12px; overflow-wrap:anywhere }
+    strong { color:#325dcc }
+  </style>
+</head>
+<body>
+  <main>
+    <small>03 / MY FIRST WEBSITE</small>
+    <h1>你好，互联网！</h1>
+    <p>验证词　<strong>蓝莓 03</strong></p>
+    <p>当前访问地址</p>
+    <code id="address">本地预览</code>
+  </main>
+  <script>
+    if (location.protocol === 'https:' || location.protocol === 'http:') {
+      document.getElementById('address').textContent = location.origin + location.pathname
+    }
+  </script>
+</body>
+</html>
